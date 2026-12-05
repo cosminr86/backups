@@ -1,1 +1,9 @@
-[]
+{
+  "filaments": [],
+  "types": [
+    {
+      "bed": 120,
+      "name": "ABS"
+    }
+  ]
+}
